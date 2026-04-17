@@ -1,3 +1,6 @@
-Mijn webpagetest (Een hele flinke ivm shoopify)
+Mijn webpagetest (Een hele flinke ivm shopify)
 
-<img width="2560" height="12940" alt="export_04172026082455" src="https://github.com/user-attachments/assets/80187659-bc50-41c7-bcc4-13b547b6c362" />
+Ik heb de meest belangrijke dingen in de screenshot gezet.
+
+<img width="1294" height="644" alt="Screenshot 2026-04-17 at 08 34 32" src="https://github.com/user-attachments/assets/fd70f1ce-447a-4607-879e-019cf53f4074" />
+
